@@ -1,0 +1,1352 @@
+===================================== 
+ОТЧЁТ ПО ПРОЕКТУ 
+===================================== 
+ 
+Дата: 14.06.2026 
+Время: 18:25:05,34 
+Пользователь: mox 
+Компьютер: DESKTOP-2BJTD37 
+Путь к проекту: C:\Users\mox\OneDrive\Desktop\votv 
+ 
+===================================== 
+СТРУКТУРА ПРОЕКТА 
+===================================== 
+ Volume in drive C has no label.
+ Volume Serial Number is 7AA7-D4FD
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv
+
+16.04.2026  12:45    <DIR>          .
+16.04.2026  12:45    <DIR>          ..
+29.01.2026  15:49    <DIR>          082c
+29.01.2026  15:49    <DIR>          a09b_0004
+19.04.2026  12:42    <DIR>          a09j_0001
+29.01.2026  15:49    <DIR>          Backups
+29.01.2026  15:49    <DIR>          LICENSES
+23.08.2025  02:31             2 161 README.txt
+29.01.2026  15:49    <DIR>          utils
+21.11.2025  20:01         1 909 083 YeetPatch.exe
+               2 File(s)      1 911 244 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Engine
+06.06.2025  20:11             8 534 Manifest_NonUFSFiles_Win64.txt
+29.01.2026  15:49    <DIR>          VotV
+06.06.2025  19:51           166 400 VotV.exe
+               2 File(s)        174 934 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Binaries
+29.01.2026  15:49    <DIR>          Extras
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          ThirdParty
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          CEF3
+29.01.2026  15:49    <DIR>          DbgHelp
+29.01.2026  15:49    <DIR>          NVIDIA
+29.01.2026  15:49    <DIR>          Ogg
+29.01.2026  15:49    <DIR>          Phonon
+29.01.2026  15:49    <DIR>          PhysX3
+29.01.2026  15:49    <DIR>          Vorbis
+29.01.2026  15:49    <DIR>          Windows
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\CEF3
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\CEF3\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:48           547 840 chrome_elf.dll
+17.09.2023  20:47         2 106 216 d3dcompiler_43.dll
+17.09.2023  20:48         4 488 904 d3dcompiler_47.dll
+17.09.2023  20:47        10 130 560 icudtl.dat
+17.09.2023  20:48        98 275 328 libcef.dll
+17.09.2023  20:48            92 672 libEGL.dll
+17.09.2023  20:48         3 922 432 libGLESv2.dll
+17.09.2023  20:48           246 209 natives_blob.bin
+29.01.2026  15:49    <DIR>          Resources
+17.09.2023  20:48         1 562 112 snapshot_blob.bin
+               9 File(s)    121 372 273 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\CEF3\Win64\Resources
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:48         6 003 861 cef.pak
+17.09.2023  20:48           279 905 cef_100_percent.pak
+17.09.2023  20:48           386 884 cef_200_percent.pak
+17.09.2023  20:48         3 565 138 cef_extensions.pak
+17.09.2023  20:48         5 183 550 devtools_resources.pak
+29.01.2026  15:49    <DIR>          locales
+               5 File(s)     15 419 338 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\CEF3\Win64\Resources\locales
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:48           317 735 am.pak
+17.09.2023  20:48           314 031 ar.pak
+17.09.2023  20:48           366 595 bg.pak
+17.09.2023  20:48           478 939 bn.pak
+17.09.2023  20:48           228 122 ca.pak
+17.09.2023  20:48           231 572 cs.pak
+17.09.2023  20:48           207 739 da.pak
+17.09.2023  20:48           226 211 de.pak
+17.09.2023  20:48           402 687 el.pak
+17.09.2023  20:48           186 958 en-GB.pak
+17.09.2023  20:48           186 991 en-US.pak
+17.09.2023  20:48           224 532 es-419.pak
+17.09.2023  20:48           228 808 es.pak
+17.09.2023  20:48           202 214 et.pak
+17.09.2023  20:48           321 134 fa.pak
+17.09.2023  20:48           211 980 fi.pak
+17.09.2023  20:48           232 070 fil.pak
+17.09.2023  20:48           243 625 fr.pak
+17.09.2023  20:48           451 818 gu.pak
+17.09.2023  20:48           265 463 he.pak
+17.09.2023  20:48           460 810 hi.pak
+17.09.2023  20:48           217 428 hr.pak
+17.09.2023  20:48           239 083 hu.pak
+17.09.2023  20:48           201 977 id.pak
+17.09.2023  20:48           220 397 it.pak
+17.09.2023  20:48           270 807 ja.pak
+17.09.2023  20:48           519 415 kn.pak
+17.09.2023  20:48           230 850 ko.pak
+17.09.2023  20:48           234 416 lt.pak
+17.09.2023  20:48           234 204 lv.pak
+17.09.2023  20:48           567 612 ml.pak
+17.09.2023  20:48           456 368 mr.pak
+17.09.2023  20:48           208 619 ms.pak
+17.09.2023  20:48           205 047 nb.pak
+17.09.2023  20:48           215 699 nl.pak
+17.09.2023  20:48           225 555 pl.pak
+17.09.2023  20:48           221 133 pt-BR.pak
+17.09.2023  20:48           223 472 pt-PT.pak
+17.09.2023  20:48           229 091 ro.pak
+17.09.2023  20:48           351 003 ru.pak
+17.09.2023  20:48           237 218 sk.pak
+17.09.2023  20:48           217 919 sl.pak
+17.09.2023  20:48           341 731 sr.pak
+17.09.2023  20:48           206 145 sv.pak
+17.09.2023  20:48           209 319 sw.pak
+17.09.2023  20:48           527 387 ta.pak
+17.09.2023  20:48           503 299 te.pak
+17.09.2023  20:48           438 108 th.pak
+17.09.2023  20:48           221 774 tr.pak
+17.09.2023  20:48           358 245 uk.pak
+17.09.2023  20:48           254 300 vi.pak
+17.09.2023  20:48           190 714 zh-CN.pak
+17.09.2023  20:48           192 079 zh-TW.pak
+              53 File(s)     15 160 448 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\DbgHelp
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:48         1 868 736 dbghelp.dll
+               1 File(s)      1 868 736 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\NVIDIA
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          GeForceNOW
+29.01.2026  15:49    <DIR>          NVaftermath
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\NVIDIA\GeForceNOW
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\NVIDIA\GeForceNOW\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:49         3 212 640 GfnRuntimeSdk.dll
+               1 File(s)      3 212 640 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\NVIDIA\NVaftermath
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\NVIDIA\NVaftermath\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:49         1 425 920 GFSDK_Aftermath_Lib.x64.dll
+               1 File(s)      1 425 920 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\Ogg
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\Ogg\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          VS2015
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\Ogg\Win64\VS2015
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:49            49 152 libogg_64.dll
+               1 File(s)         49 152 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\Phonon
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\Phonon\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:49            36 352 GPUUtilities.dll
+17.09.2023  20:49               753 Intel Thread Building Blocks.tps
+17.09.2023  20:49               727 Intel-Embree.tps
+17.09.2023  20:49        28 873 216 phonon.dll
+17.09.2023  20:49           533 504 RadeonRays.dll
+17.09.2023  20:49               845 RadeonRaysSDK.tps
+17.09.2023  20:49         1 352 192 tanrt64.dll
+17.09.2023  20:49               838 Trueaudionext-v1-2-2-4.tps
+               8 File(s)     30 798 427 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\PhysX3
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\PhysX3\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          VS2015
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:50         1 043 968 ApexFramework_x64.dll
+17.09.2023  20:50         1 219 072 APEX_Clothing_x64.dll
+17.09.2023  20:50         2 009 600 APEX_Destructible_x64.dll
+17.09.2023  20:50         3 329 536 APEX_Legacy_x64.dll
+17.09.2023  20:50           265 728 NvCloth_x64.dll
+17.09.2023  20:50         1 598 976 PhysX3Common_x64.dll
+17.09.2023  20:50           244 736 PhysX3Cooking_x64.dll
+17.09.2023  20:50         2 105 344 PhysX3_x64.dll
+17.09.2023  20:50            54 784 PxFoundation_x64.dll
+17.09.2023  20:50           188 928 PxPvdSDK_x64.dll
+              10 File(s)     12 060 672 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\Vorbis
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\Vorbis\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          VS2015
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\Vorbis\Win64\VS2015
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:51            37 888 libvorbisfile_64.dll
+17.09.2023  20:51         1 714 176 libvorbis_64.dll
+               2 File(s)      1 752 064 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\Windows
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          XAudio2_9
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\Windows\XAudio2_9
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          x64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\ThirdParty\Windows\XAudio2_9\x64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:51           847 440 xaudio2_9redist.dll
+               1 File(s)        847 440 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Binaries\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  20:57         3 693 568 UnrealCEFSubProcess.exe
+               1 File(s)      3 693 568 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Extras
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Redist
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Extras\Redist
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          en-us
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\Engine\Extras\Redist\en-us
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  21:16        41 033 784 UE4PrereqSetup_x64.exe
+               1 File(s)     41 033 784 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\VotV
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Binaries
+29.01.2026  15:49    <DIR>          Content
+21.01.2026  09:53               178 index
+               1 File(s)            178 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\VotV\Binaries
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\VotV\Binaries\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+17.09.2023  21:45        49 771 408 OpenImageDenoise.dll
+17.09.2023  21:45           383 856 tbb12.dll
+17.05.2025  15:53        84 218 368 VotV-Win64-Shipping.exe
+               3 File(s)    134 373 632 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\VotV\Content
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Paks
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\082c\VotV\Content\Paks
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+06.06.2025  20:10     6 876 229 907 VotV-WindowsNoEditor.pak
+               1 File(s)  6 876 229 907 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          WindowsNoEditor
+29.01.2026  15:49    <DIR>          YeetPatch
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Engine
+24.11.2025  18:57             9 313 Manifest_NonUFSFiles_Win64.txt
+29.01.2026  15:49    <DIR>          VotV
+24.11.2025  18:51           166 400 VotV.exe
+               2 File(s)        175 713 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Binaries
+29.01.2026  15:49    <DIR>          Content
+29.01.2026  15:49    <DIR>          Extras
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          ThirdParty
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          CEF3
+29.01.2026  15:49    <DIR>          DbgHelp
+29.01.2026  15:49    <DIR>          NVIDIA
+29.01.2026  15:49    <DIR>          Ogg
+29.01.2026  15:49    <DIR>          Phonon
+29.01.2026  15:49    <DIR>          PhysX3
+29.01.2026  15:49    <DIR>          Vorbis
+29.01.2026  15:49    <DIR>          Windows
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\CEF3
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\CEF3\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  20:56           547 840 chrome_elf.dll
+28.06.2025  20:56         2 106 216 d3dcompiler_43.dll
+28.06.2025  20:56         4 488 904 d3dcompiler_47.dll
+28.06.2025  20:56        10 130 560 icudtl.dat
+28.06.2025  20:56        98 275 328 libcef.dll
+28.06.2025  20:56            92 672 libEGL.dll
+28.06.2025  20:56         3 922 432 libGLESv2.dll
+28.06.2025  20:56           246 209 natives_blob.bin
+29.01.2026  15:49    <DIR>          Resources
+28.06.2025  20:56         1 562 112 snapshot_blob.bin
+               9 File(s)    121 372 273 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\CEF3\Win64\Resources
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  20:56         6 003 861 cef.pak
+28.06.2025  20:56           279 905 cef_100_percent.pak
+28.06.2025  20:56           386 884 cef_200_percent.pak
+28.06.2025  20:56         3 565 138 cef_extensions.pak
+28.06.2025  20:56         5 183 550 devtools_resources.pak
+29.01.2026  15:49    <DIR>          locales
+               5 File(s)     15 419 338 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\CEF3\Win64\Resources\locales
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  20:56           317 735 am.pak
+28.06.2025  20:56           314 031 ar.pak
+28.06.2025  20:56           366 595 bg.pak
+28.06.2025  20:56           478 939 bn.pak
+28.06.2025  20:56           228 122 ca.pak
+28.06.2025  20:56           231 572 cs.pak
+28.06.2025  20:56           207 739 da.pak
+28.06.2025  20:56           226 211 de.pak
+28.06.2025  20:56           402 687 el.pak
+28.06.2025  20:56           186 958 en-GB.pak
+28.06.2025  20:56           186 991 en-US.pak
+28.06.2025  20:56           224 532 es-419.pak
+28.06.2025  20:56           228 808 es.pak
+28.06.2025  20:56           202 214 et.pak
+28.06.2025  20:56           321 134 fa.pak
+28.06.2025  20:56           211 980 fi.pak
+28.06.2025  20:56           232 070 fil.pak
+28.06.2025  20:56           243 625 fr.pak
+28.06.2025  20:56           451 818 gu.pak
+28.06.2025  20:56           265 463 he.pak
+28.06.2025  20:56           460 810 hi.pak
+28.06.2025  20:56           217 428 hr.pak
+28.06.2025  20:56           239 083 hu.pak
+28.06.2025  20:56           201 977 id.pak
+28.06.2025  20:56           220 397 it.pak
+28.06.2025  20:56           270 807 ja.pak
+28.06.2025  20:56           519 415 kn.pak
+28.06.2025  20:56           230 850 ko.pak
+28.06.2025  20:56           234 416 lt.pak
+28.06.2025  20:56           234 204 lv.pak
+28.06.2025  20:56           567 612 ml.pak
+28.06.2025  20:56           456 368 mr.pak
+28.06.2025  20:56           208 619 ms.pak
+28.06.2025  20:56           205 047 nb.pak
+28.06.2025  20:56           215 699 nl.pak
+28.06.2025  20:56           225 555 pl.pak
+28.06.2025  20:56           221 133 pt-BR.pak
+28.06.2025  20:56           223 472 pt-PT.pak
+28.06.2025  20:56           229 091 ro.pak
+28.06.2025  20:56           351 003 ru.pak
+28.06.2025  20:56           237 218 sk.pak
+28.06.2025  20:56           217 919 sl.pak
+28.06.2025  20:56           341 731 sr.pak
+28.06.2025  20:56           206 145 sv.pak
+28.06.2025  20:56           209 319 sw.pak
+28.06.2025  20:56           527 387 ta.pak
+28.06.2025  20:56           503 299 te.pak
+28.06.2025  20:56           438 108 th.pak
+28.06.2025  20:56           221 774 tr.pak
+28.06.2025  20:56           358 245 uk.pak
+28.06.2025  20:56           254 300 vi.pak
+28.06.2025  20:56           190 714 zh-CN.pak
+28.06.2025  20:56           192 079 zh-TW.pak
+              53 File(s)     15 160 448 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\DbgHelp
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  20:56         1 868 736 dbghelp.dll
+               1 File(s)      1 868 736 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\NVIDIA
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          GeForceNOW
+29.01.2026  15:49    <DIR>          NVaftermath
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\NVIDIA\GeForceNOW
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\NVIDIA\GeForceNOW\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  20:56         3 212 640 GfnRuntimeSdk.dll
+               1 File(s)      3 212 640 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\NVIDIA\NVaftermath
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\NVIDIA\NVaftermath\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  20:56         1 425 920 GFSDK_Aftermath_Lib.x64.dll
+               1 File(s)      1 425 920 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\Ogg
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\Ogg\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          VS2015
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\Ogg\Win64\VS2015
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  20:56            49 152 libogg_64.dll
+               1 File(s)         49 152 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\Phonon
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\Phonon\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  20:56            36 352 GPUUtilities.dll
+28.06.2025  20:56               753 Intel Thread Building Blocks.tps
+28.06.2025  20:56               727 Intel-Embree.tps
+28.06.2025  20:56        28 873 216 phonon.dll
+28.06.2025  20:56           533 504 RadeonRays.dll
+28.06.2025  20:56               845 RadeonRaysSDK.tps
+28.06.2025  20:56         1 352 192 tanrt64.dll
+28.06.2025  20:56               838 Trueaudionext-v1-2-2-4.tps
+               8 File(s)     30 798 427 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\PhysX3
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\PhysX3\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          VS2015
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  20:57         1 043 968 ApexFramework_x64.dll
+28.06.2025  20:57         1 219 072 APEX_Clothing_x64.dll
+28.06.2025  20:57         2 009 600 APEX_Destructible_x64.dll
+28.06.2025  20:57         3 329 536 APEX_Legacy_x64.dll
+28.06.2025  20:57           265 728 NvCloth_x64.dll
+28.06.2025  20:57         1 598 976 PhysX3Common_x64.dll
+28.06.2025  20:57           244 736 PhysX3Cooking_x64.dll
+28.06.2025  20:57         2 105 344 PhysX3_x64.dll
+28.06.2025  20:57            54 784 PxFoundation_x64.dll
+28.06.2025  20:57           188 928 PxPvdSDK_x64.dll
+              10 File(s)     12 060 672 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\Vorbis
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\Vorbis\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          VS2015
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\Vorbis\Win64\VS2015
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  20:57            37 888 libvorbisfile_64.dll
+28.06.2025  20:57         1 714 176 libvorbis_64.dll
+               2 File(s)      1 752 064 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\Windows
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          XAudio2_9
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\Windows\XAudio2_9
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          x64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\ThirdParty\Windows\XAudio2_9\x64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  20:57           847 440 xaudio2_9redist.dll
+               1 File(s)        847 440 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Binaries\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  21:00         3 693 568 UnrealCEFSubProcess.exe
+               1 File(s)      3 693 568 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Content
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          SlateDebug
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Content\SlateDebug
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Fonts
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Content\SlateDebug\Fonts
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Extras
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Redist
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Extras\Redist
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          en-us
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Engine\Extras\Redist\en-us
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  21:09        41 033 784 UE4PrereqSetup_x64.exe
+               1 File(s)     41 033 784 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\VotV
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Binaries
+29.01.2026  15:49    <DIR>          Content
+22.02.2026  21:06               178 index
+               1 File(s)            178 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\VotV\Binaries
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\VotV\Binaries\Win64
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+28.06.2025  21:24        49 771 408 OpenImageDenoise.dll
+28.06.2025  21:24           383 856 tbb12.dll
+24.11.2025  18:33        84 577 792 VotV-Win64-Shipping.exe
+               3 File(s)    134 733 056 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\VotV\Content
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          AppMerger
+29.01.2026  15:49    <DIR>          Paks
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\VotV\Content\AppMerger
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+14.10.2025  17:58           752 128 avcodec-62.dll
+14.10.2025  17:58           228 352 avfilter-11.dll
+14.10.2025  17:58           640 512 avformat-62.dll
+14.10.2025  17:58         1 049 088 avutil-60.dll
+14.10.2025  17:58           444 928 ffmpeg.exe
+07.10.2025  11:50             4 376 FFmpeg.LICENSE.md
+14.10.2025  17:56         8 399 875 libSvtAv1Enc.dll
+23.11.2025  23:34            14 848 MSC_Merger.exe
+07.10.2025  11:59             1 709 SVT-AV1.LICENSE.md
+07.10.2025  12:00             5 767 SVT-AV1.PATENTS.md
+14.10.2025  17:58           140 288 swresample-6.dll
+14.10.2025  17:58         1 750 016 swscale-9.dll
+              12 File(s)     13 431 887 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\VotV\Content\Paks
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+24.11.2025  18:57     7 838 621 282 VotV-WindowsNoEditor.pak
+               1 File(s)  7 838 621 282 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+29.01.2026  15:49    <DIR>          LICENSES
+24.11.2025  20:26               511 README_LINUX.txt
+24.11.2025  20:26             2 161 README_WINDOWS.txt
+29.01.2026  15:49    <DIR>          utils
+24.11.2025  20:26         1 909 083 YeetPatch.exe
+24.11.2025  20:26            19 972 YeetPatch.sh
+               4 File(s)      1 931 727 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch\LICENSES
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+24.11.2025  20:26             3 990 7z.LICENSE.txt
+24.11.2025  20:26             1 509 desync.LICENSE.txt
+24.11.2025  20:26             4 523 OFL.txt
+24.11.2025  20:26             1 096 SevenZipExtractor.LICENSE.txt
+24.11.2025  20:26             1 121 SharpGen.Runtime.LICENSE.txt
+24.11.2025  20:26             1 139 System.Management.LICENSE.txt
+24.11.2025  20:26             1 111 Vortice.Windows.LICENSE.txt
+               7 File(s)         14 489 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch\utils
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+24.11.2025  20:26         1 891 840 7z.dll
+24.11.2025  20:26        20 231 168 desync.exe
+               2 File(s)     22 123 008 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          WindowsNoEditor
+19.04.2026  12:42    <DIR>          YeetPatch
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Engine
+30.03.2026  21:22             9 190 Manifest_NonUFSFiles_Win64.txt
+19.04.2026  12:42    <DIR>          VotV
+30.03.2026  21:12           166 400 VotV.exe
+               2 File(s)        175 590 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Binaries
+19.04.2026  12:42    <DIR>          Content
+19.04.2026  12:42    <DIR>          Extras
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          ThirdParty
+19.04.2026  12:42    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          CEF3
+19.04.2026  12:42    <DIR>          DbgHelp
+19.04.2026  12:42    <DIR>          NVIDIA
+19.04.2026  12:42    <DIR>          Ogg
+19.04.2026  12:42    <DIR>          Phonon
+19.04.2026  12:42    <DIR>          PhysX3
+19.04.2026  12:42    <DIR>          Vorbis
+19.04.2026  12:42    <DIR>          Windows
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\CEF3
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\CEF3\Win64
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  20:56           547 840 chrome_elf.dll
+28.06.2025  20:56         2 106 216 d3dcompiler_43.dll
+28.06.2025  20:56         4 488 904 d3dcompiler_47.dll
+28.06.2025  20:56        10 130 560 icudtl.dat
+28.06.2025  20:56        98 275 328 libcef.dll
+28.06.2025  20:56            92 672 libEGL.dll
+28.06.2025  20:56         3 922 432 libGLESv2.dll
+28.06.2025  20:56           246 209 natives_blob.bin
+19.04.2026  12:42    <DIR>          Resources
+28.06.2025  20:56         1 562 112 snapshot_blob.bin
+               9 File(s)    121 372 273 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\CEF3\Win64\Resources
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  20:56         6 003 861 cef.pak
+28.06.2025  20:56           279 905 cef_100_percent.pak
+28.06.2025  20:56           386 884 cef_200_percent.pak
+28.06.2025  20:56         3 565 138 cef_extensions.pak
+28.06.2025  20:56         5 183 550 devtools_resources.pak
+19.04.2026  12:42    <DIR>          locales
+               5 File(s)     15 419 338 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\CEF3\Win64\Resources\locales
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  20:56           317 735 am.pak
+28.06.2025  20:56           314 031 ar.pak
+28.06.2025  20:56           366 595 bg.pak
+28.06.2025  20:56           478 939 bn.pak
+28.06.2025  20:56           228 122 ca.pak
+28.06.2025  20:56           231 572 cs.pak
+28.06.2025  20:56           207 739 da.pak
+28.06.2025  20:56           226 211 de.pak
+28.06.2025  20:56           402 687 el.pak
+28.06.2025  20:56           186 958 en-GB.pak
+28.06.2025  20:56           186 991 en-US.pak
+28.06.2025  20:56           224 532 es-419.pak
+28.06.2025  20:56           228 808 es.pak
+28.06.2025  20:56           202 214 et.pak
+28.06.2025  20:56           321 134 fa.pak
+28.06.2025  20:56           211 980 fi.pak
+28.06.2025  20:56           232 070 fil.pak
+28.06.2025  20:56           243 625 fr.pak
+28.06.2025  20:56           451 818 gu.pak
+28.06.2025  20:56           265 463 he.pak
+28.06.2025  20:56           460 810 hi.pak
+28.06.2025  20:56           217 428 hr.pak
+28.06.2025  20:56           239 083 hu.pak
+28.06.2025  20:56           201 977 id.pak
+28.06.2025  20:56           220 397 it.pak
+28.06.2025  20:56           270 807 ja.pak
+28.06.2025  20:56           519 415 kn.pak
+28.06.2025  20:56           230 850 ko.pak
+28.06.2025  20:56           234 416 lt.pak
+28.06.2025  20:56           234 204 lv.pak
+28.06.2025  20:56           567 612 ml.pak
+28.06.2025  20:56           456 368 mr.pak
+28.06.2025  20:56           208 619 ms.pak
+28.06.2025  20:56           205 047 nb.pak
+28.06.2025  20:56           215 699 nl.pak
+28.06.2025  20:56           225 555 pl.pak
+28.06.2025  20:56           221 133 pt-BR.pak
+28.06.2025  20:56           223 472 pt-PT.pak
+28.06.2025  20:56           229 091 ro.pak
+28.06.2025  20:56           351 003 ru.pak
+28.06.2025  20:56           237 218 sk.pak
+28.06.2025  20:56           217 919 sl.pak
+28.06.2025  20:56           341 731 sr.pak
+28.06.2025  20:56           206 145 sv.pak
+28.06.2025  20:56           209 319 sw.pak
+28.06.2025  20:56           527 387 ta.pak
+28.06.2025  20:56           503 299 te.pak
+28.06.2025  20:56           438 108 th.pak
+28.06.2025  20:56           221 774 tr.pak
+28.06.2025  20:56           358 245 uk.pak
+28.06.2025  20:56           254 300 vi.pak
+28.06.2025  20:56           190 714 zh-CN.pak
+28.06.2025  20:56           192 079 zh-TW.pak
+              53 File(s)     15 160 448 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\DbgHelp
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  20:56         1 868 736 dbghelp.dll
+               1 File(s)      1 868 736 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\NVIDIA
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          GeForceNOW
+19.04.2026  12:42    <DIR>          NVaftermath
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\NVIDIA\GeForceNOW
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\NVIDIA\GeForceNOW\Win64
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  20:56         3 212 640 GfnRuntimeSdk.dll
+               1 File(s)      3 212 640 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\NVIDIA\NVaftermath
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\NVIDIA\NVaftermath\Win64
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  20:56         1 425 920 GFSDK_Aftermath_Lib.x64.dll
+               1 File(s)      1 425 920 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\Ogg
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\Ogg\Win64
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          VS2015
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\Ogg\Win64\VS2015
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  20:56            49 152 libogg_64.dll
+               1 File(s)         49 152 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\Phonon
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\Phonon\Win64
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  20:56            36 352 GPUUtilities.dll
+28.06.2025  20:56               753 Intel Thread Building Blocks.tps
+28.06.2025  20:56               727 Intel-Embree.tps
+28.06.2025  20:56        28 873 216 phonon.dll
+28.06.2025  20:56           533 504 RadeonRays.dll
+28.06.2025  20:56               845 RadeonRaysSDK.tps
+28.06.2025  20:56         1 352 192 tanrt64.dll
+28.06.2025  20:56               838 Trueaudionext-v1-2-2-4.tps
+               8 File(s)     30 798 427 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\PhysX3
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\PhysX3\Win64
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          VS2015
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  20:57         1 043 968 ApexFramework_x64.dll
+28.06.2025  20:57         1 219 072 APEX_Clothing_x64.dll
+28.06.2025  20:57         2 009 600 APEX_Destructible_x64.dll
+28.06.2025  20:57         3 329 536 APEX_Legacy_x64.dll
+28.06.2025  20:57           265 728 NvCloth_x64.dll
+28.06.2025  20:57         1 598 976 PhysX3Common_x64.dll
+28.06.2025  20:57           244 736 PhysX3Cooking_x64.dll
+28.06.2025  20:57         2 105 344 PhysX3_x64.dll
+28.06.2025  20:57            54 784 PxFoundation_x64.dll
+28.06.2025  20:57           188 928 PxPvdSDK_x64.dll
+              10 File(s)     12 060 672 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\Vorbis
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\Vorbis\Win64
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          VS2015
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\Vorbis\Win64\VS2015
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  20:57            37 888 libvorbisfile_64.dll
+28.06.2025  20:57         1 714 176 libvorbis_64.dll
+               2 File(s)      1 752 064 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\Windows
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          XAudio2_9
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\Windows\XAudio2_9
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          x64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\ThirdParty\Windows\XAudio2_9\x64
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  20:57           847 440 xaudio2_9redist.dll
+               1 File(s)        847 440 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Binaries\Win64
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  21:00         3 693 568 UnrealCEFSubProcess.exe
+               1 File(s)      3 693 568 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Content
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          SlateDebug
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Content\SlateDebug
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Fonts
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Content\SlateDebug\Fonts
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Extras
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Redist
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Extras\Redist
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          en-us
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Engine\Extras\Redist\en-us
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+28.06.2025  21:09        41 033 784 UE4PrereqSetup_x64.exe
+               1 File(s)     41 033 784 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\VotV
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Binaries
+19.04.2026  12:42    <DIR>          Content
+16.04.2026  14:42               178 index
+               1 File(s)            178 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\VotV\Binaries
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          Win64
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\VotV\Binaries\Win64
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+30.03.2026  20:45        84 555 264 VotV-Win64-Shipping.exe
+               1 File(s)     84 555 264 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\VotV\Content
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          AppMerger
+19.04.2026  12:42    <DIR>          Paks
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\VotV\Content\AppMerger
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+14.10.2025  17:58           752 128 avcodec-62.dll
+14.10.2025  17:58           228 352 avfilter-11.dll
+14.10.2025  17:58           640 512 avformat-62.dll
+14.10.2025  17:58         1 049 088 avutil-60.dll
+14.10.2025  17:58           444 928 ffmpeg.exe
+07.10.2025  11:50             4 376 FFmpeg.LICENSE.md
+14.10.2025  17:56         8 399 875 libSvtAv1Enc.dll
+23.11.2025  23:34            14 848 MSC_Merger.exe
+07.10.2025  11:59             1 709 SVT-AV1.LICENSE.md
+07.10.2025  12:00             5 767 SVT-AV1.PATENTS.md
+14.10.2025  17:58           140 288 swresample-6.dll
+14.10.2025  17:58         1 750 016 swscale-9.dll
+              12 File(s)     13 431 887 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\VotV\Content\Paks
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+30.03.2026  21:22     8 094 090 919 VotV-WindowsNoEditor.pak
+               1 File(s)  8 094 090 919 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\YeetPatch
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+19.04.2026  12:42    <DIR>          LICENSES
+29.03.2026  21:31             2 161 README.txt
+19.04.2026  12:42    <DIR>          utils
+29.03.2026  21:31         2 926 059 YeetPatch.exe
+               2 File(s)      2 928 220 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\YeetPatch\LICENSES
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+29.03.2026  21:31             3 990 7z.LICENSE.txt
+29.03.2026  21:31             1 509 desync.LICENSE.txt
+29.03.2026  21:31             4 523 OFL.txt
+29.03.2026  21:31             1 096 SevenZipExtractor.LICENSE.txt
+29.03.2026  21:31             1 121 SharpGen.Runtime.LICENSE.txt
+29.03.2026  21:31             1 139 System.Management.LICENSE.txt
+29.03.2026  21:31             1 111 Vortice.Windows.LICENSE.txt
+               7 File(s)         14 489 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\YeetPatch\utils
+
+19.04.2026  12:42    <DIR>          .
+19.04.2026  12:42    <DIR>          ..
+29.03.2026  21:31         1 891 840 7z.dll
+29.03.2026  21:31        20 231 168 desync.exe
+               2 File(s)     22 123 008 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\Backups
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+20.01.2026  12:39                22 VotV_Backup_20260120_123958.zip
+               1 File(s)             22 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\LICENSES
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+11.06.2025  18:39             3 990 7z.LICENSE.txt
+28.05.2024  13:02             1 509 desync.LICENSE.txt
+12.06.2025  19:38             4 523 OFL.txt
+11.06.2025  18:39             1 096 SevenZipExtractor.LICENSE.txt
+12.06.2025  19:45             1 121 SharpGen.Runtime.LICENSE.txt
+12.06.2025  19:41             1 139 System.Management.LICENSE.txt
+12.06.2025  19:46             1 111 Vortice.Windows.LICENSE.txt
+               7 File(s)         14 489 bytes
+
+ Directory of C:\Users\mox\OneDrive\Desktop\votv\utils
+
+29.01.2026  15:49    <DIR>          .
+29.01.2026  15:49    <DIR>          ..
+27.11.2024  21:01         1 891 840 7z.dll
+28.05.2024  13:04        20 231 168 desync.exe
+               2 File(s)     22 123 008 bytes
+
+     Total Files Listed:
+             361 File(s) 24 009 261 695 bytes
+             392 Dir(s)  421 231 681 536 bytes free
+ 
+===================================== 
+ПОДСЧЁТ ФАЙЛОВ И ПАПОК 
+===================================== 
+Количество файлов: 361 
+Количество папок: 130 
+ 
+===================================== 
+ФАЙЛЫ ПО РАСШИРЕНИЯМ 
+===================================== 
+ 
+Python-файлов: 0 
+ 
+HTML-файлов: 0 
+ 
+CSS-файлов: 0 
+ 
+JS-файлов: 0 
+ 
+C:\Users\mox\OneDrive\Desktop\votv\README.txt 
+C:\Users\mox\OneDrive\Desktop\votv\082c\Manifest_NonUFSFiles_Win64.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\WindowsNoEditor\Manifest_NonUFSFiles_Win64.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch\README_LINUX.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch\README_WINDOWS.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch\LICENSES\7z.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch\LICENSES\desync.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch\LICENSES\OFL.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch\LICENSES\SevenZipExtractor.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch\LICENSES\SharpGen.Runtime.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch\LICENSES\System.Management.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09b_0004\YeetPatch\LICENSES\Vortice.Windows.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\WindowsNoEditor\Manifest_NonUFSFiles_Win64.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\YeetPatch\README.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\YeetPatch\LICENSES\7z.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\YeetPatch\LICENSES\desync.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\YeetPatch\LICENSES\OFL.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\YeetPatch\LICENSES\SevenZipExtractor.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\YeetPatch\LICENSES\SharpGen.Runtime.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\YeetPatch\LICENSES\System.Management.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\a09j_0001\YeetPatch\LICENSES\Vortice.Windows.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\LICENSES\7z.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\LICENSES\desync.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\LICENSES\OFL.txt 
+C:\Users\mox\OneDrive\Desktop\votv\LICENSES\SevenZipExtractor.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\LICENSES\SharpGen.Runtime.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\LICENSES\System.Management.LICENSE.txt 
+C:\Users\mox\OneDrive\Desktop\votv\LICENSES\Vortice.Windows.LICENSE.txt 
+TXT-файлов: 28 
+ 
+===================================== 
+ПРОВЕРКИ 
+===================================== 
+README.md не найден 
+Папка src не найдена 
+Папка docs не найдена 
+Папка tests не найдена 
